@@ -59,3 +59,23 @@ PUSH-A-BUTTON-3D[CODESPACES: BUTTON-3D]/
 |    L__ README.md
 |-- LICENCE
 |--.gitignore
+
+---
+
+## 💡 Future Plans / Monetization
+
+- Premium button skins and effects
+- Extra chaos events pack
+- Leaderboards, high-score sharing, and social media intergration
+- Cloud-based multiplayer expansion
+
+---
+
+## ⚖ Licence
+
+This project is licenced under the **`MIT Licence`** - free to use, modify, and share.
+
+---
+
+## 👏 Contributing
+Feel free to fork, add new button effects, or suggest new chaos events! Help me make Push-A-Button 3D even more wild and fun!
